@@ -1,0 +1,150 @@
+/* Form */
+.form {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+}
+
+.addButton {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.addButton:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(157, 78, 221, 0.4);
+}
+
+/* List */
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.emptyState {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.5);
+    padding: 2rem;
+    font-style: italic;
+}
+
+/* Item */
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.item:hover {
+    background: rgba(255, 255, 255, 0.06);
+    transform: translateX(4px);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.itemContent {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex: 1;
+    cursor: pointer;
+}
+
+.checkbox {
+    width: 22px;
+    height: 22px;
+    border: 2px solid var(--accent);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.checkbox.checked {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.checkmark {
+    color: white;
+    font-size: 14px;
+}
+
+.text {
+    font-size: 1.1rem;
+    color: white;
+    transition: all 0.2s;
+    word-break: break-all;
+}
+
+.text.completed {
+    text-decoration: line-through;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.deleteBtn {
+    background: transparent;
+    color: rgba(255, 255, 255, 0.4);
+    border: none;
+    padding: 0.5rem;
+    border-radius: 8px;
+}
+
+.deleteBtn:hover {
+    background: rgba(239, 35, 60, 0.1);
+    color: var(--danger);
+    border-color: rgba(239, 35, 60, 0.3);
+}
+
+/* Filter */
+.filterContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.filterGroup {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.3rem;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+.filterBtn {
+    border: none;
+    background: transparent;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.filterBtn.active {
+    background: var(--primary);
+    color: white;
+    opacity: 1;
+    box-shadow: 0 2px 8px rgba(157, 78, 221, 0.4);
+}
+
+.stats {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.5);
+}
